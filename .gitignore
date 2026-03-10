@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+# Temp files created by the script itself
+/tmp/df_scan_*
+/tmp/df_dupes_*
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*.swo
